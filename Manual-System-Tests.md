@@ -1,3 +1,9 @@
+# List of Test Runs
+* [18.12.2023](https://github.com/bastianferch/AthleteView/wiki/18_12_23)
+* [15.01.2024](https://github.com/bastianferch/AthleteView/wiki/15_01_24)
+* [28.01.2024](https://github.com/bastianferch/AthleteView/wiki/28_01_24)
+* [29.01.2024](https://github.com/bastianferch/AthleteView/wiki/29_01_24)
+
 # Test Case Table
 
 | **Test Case ID:** | **Test Case Title:** | **Preconditions:** | **Actions**               | **Expected Results**    | **Type** |
